@@ -1,0 +1,118 @@
+.container {
+    height: 400px;
+    border: 1px solid red;
+    display: flex;
+    justify-content: start;  
+    align-items: center;
+    gap: 10px ;
+    flex-wrap: wrap;
+}
+
+.container2 {
+    height: 400px;
+    border: 1px solid red;
+    display: flex;
+    justify-content: start;  
+    align-items: center;
+    gap: 10px ;
+    flex-wrap: wrap;
+}
+
+.container3 {
+    height: 400px;
+    border: 1px solid red;
+    display: flex;
+    justify-content: start;  
+    align-items: center;
+    gap: 10px ;
+    flex-wrap: wrap;
+}
+
+.container4 {
+    height: 400px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: start;  
+    align-items: center;
+    gap: 10px ;
+    flex-wrap: wrap;
+}
+
+.container5 {
+    height: 400px;
+    border: 1px solid ;
+    display: flex;
+    justify-content: start;  
+    align-items: center;
+    gap: 10px ;
+    flex-wrap: wrap;
+}
+
+.container6 {
+    height: 400px;
+    border: 1px solid red;
+    display: flex;
+    justify-content: start;  
+    align-items: center;
+    gap: 10px ;
+    flex-wrap: wrap;
+}
+
+.box {
+  
+    border: 1px solid plum;
+    width: 24%;
+    height: 200px;
+    background-color: rgb(59, 190, 59);
+}
+
+.box1 {
+  
+    border: 1px solid purple;
+    width: 32.5%;
+    height: 200px;
+    background-color: aqua;
+}
+
+.box2 {
+  
+    border: 1px solid palegreen;
+    width: 24%;
+    height: 200px;
+    background-color: honeydew;
+}
+
+.box3 {
+  
+    border: 1px solid honeydew;
+    width: 32.5%;
+    
+    height: 200px;
+    background-color: palegreen;
+}
+
+.box4 {
+  
+    border: 1px solid blue;
+    width: 24%;
+    height: 200px;
+    background-color: honeydew;
+}
+
+.box5 {
+  
+    border: 1px solid chartreuse;
+    width: 32.5%;
+    height: 200px;
+    background-color: red;
+}
+
+.box6 {
+  
+    border: 1px solid blueviolet;
+    width: 24%;
+    height: 200px;
+    background-color: aquamarine;
+}
+
+
